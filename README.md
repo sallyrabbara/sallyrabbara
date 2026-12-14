@@ -1,14 +1,8 @@
-I'm moving into security and using this account as the record of it: what I build, what breaks, and what I work out from it.
+Aerospace engineer. Aerodynamics, propulsion, CFD.
 
-No polished portfolio here yet. Repos go up as the work gets done, not before.
+Picking up security on the side, mostly from the angle I find interesting: how the systems I already work on fail, and what happens when someone makes them fail on purpose.
 
-**Currently building**
-
-A home lab (hypervisor, a few VMs, and a firewall with segmented networks) so I have something real to break and fix.
-
-**Currently learning**
-
-Networking and Linux fundamentals, which everything else sits on top of.
+This account is where that work goes as it gets done. Nothing up yet that's worth your time.
 
 **Reach me**
 
